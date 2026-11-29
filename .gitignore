@@ -1,0 +1,15 @@
+# Whitelist: only own scripts. Not here: ReSaver\ (FallrimTools, third party), shots\ (screenshots),
+# perf captures, caches (*.pkl, *.pickle) built from the game's exe/pdb.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/*.py
+!/*.ps1
+!/perf/
+/perf/*
+!/perf/*.py
+!/savedump/
+/savedump/*
+!/savedump/*.java
+__pycache__/
